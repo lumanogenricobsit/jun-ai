@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="Jun.Ai — your personal AI assistant.">
+  <title>Jun.Ai — Your Personal AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-one"></span>
+    <span class="orb orb-two"></span>
+    <span class="grid-glow"></span>
+    <div class="stars"></div>
+  </div>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <a class="brand" href="#" aria-label="Jun.Ai home">
+        <span class="brand-mark">J</span>
+        <span>Jun<span class="brand-accent">.Ai</span></span>
+      </a>
+
+      <button class="icon-button" id="close-sidebar"
+        type="button" aria-label="Close sidebar">✕</button>
+    </div>
+
+    <button class="new-chat-button" id="new-chat" type="button">
+      <span>＋</span> New Chat
+    </button>
+
+    <div class="history-heading">YOUR CONVERSATIONS</div>
+
+    <div class="history-list" id="history-list">
+      <!-- Chat history will appear here -->
+    </div>
+
+    <div class="sidebar-footer">
+      <span class="sidebar-status"></span>
+      Jun.Ai Personal Assistant
+    </div>
+  </aside>
+
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="icon-button menu-button" id="open-sidebar"
+        type="button" aria-label="Open chat history">☰</button>
+
+      <a class="brand" href="#" aria-label="Jun.Ai home">
+        <span class="brand-mark">J</span>
+        <span>Jun<span class="brand-accent">.Ai</span></span>
+      </a>
+    </div>
+
+    <div class="topbar-right">
+      <span class="online-pill"><i></i> AI ASSISTANT</span>
+      <button class="icon-button" id="clear-chat"
+        type="button" title="Clear conversation"
+        aria-label="Clear conversation">↻</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="intro">
+      <div class="eyebrow">
+        <span class="eyebrow-line"></span>
+        YOUR INTELLIGENT SPACE
+      </div>
+
+      <h1>
+        Think beyond<br>
+        <span class="gradient-text">the ordinary.</span>
+      </h1>
+
+      <p class="intro-copy">
+        Meet Jun.Ai — a space to ask questions, explore ideas,
+        and turn thoughts into something useful.
+      </p>
+
+      <div class="feature-row">
+        <span>✦ Ask anything</span>
+        <span>✦ Create ideas</span>
+        <span>✦ Learn more</span>
+      </div>
+    </section>
+
+    <section class="chat-card" aria-label="Jun.Ai chat">
+      <div class="chat-heading">
+        <div class="assistant-identity">
+          <div class="assistant-avatar">
+            J<span class="avatar-spark">✦</span>
+          </div>
+
+          <div>
+            <strong>Jun.Ai</strong>
+            <small>Your AI assistant</small>
+          </div>
+        </div>
+
+        <span class="model-label">
+          <i></i> AI ASSISTANT
+        </span>
+      </div>
+
+      <div class="conversation" id="conversation" aria-live="polite">
+        <div class="message assistant-message">
+          <div class="mini-avatar">J</div>
+          <div class="bubble-wrap">
+            <span class="sender">Jun.Ai</span>
+            <div class="bubble">
+              Hello! Welcome to Jun.Ai. I'm ready to help you explore ideas,
+              understand topics, and get creative. What would you like to talk about?
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="prompt-label">TRY ASKING</div>
+
+      <div class="suggestions">
+        <button type="button" class="suggestion">
+          Explain a difficult topic
+        </button>
+        <button type="button" class="suggestion">
+          Help me brainstorm
+        </button>
+        <button type="button" class="suggestion">
+          Summarize some text
+        </button>
+      </div>
+
+      <form class="composer" id="chat-form">
+        <input id="user-input" type="text"
+          placeholder="Message Jun.Ai..."
+          autocomplete="off" maxlength="2000"
+          aria-label="Message Jun.Ai">
+
+        <button class="send-button" type="submit"
+          aria-label="Send message">➤</button>
+      </form>
+
+      <p class="disclaimer">
+        Powered by Jun.Ai · Built to help you explore what's possible.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    JUN.AI <span>•</span> BUILT TO EXPLORE WHAT'S POSSIBLE
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
